@@ -15,13 +15,15 @@ Use active recall first: close the notes, explain the topic, and write a small e
 
 ## Day 1 — SQL Window Functions
 
-| Target | Planned review | Status |
-|---|---|---|
-| Day 0 | Day 1 session | Pending |
-| Day 1 | Next study day | Pending |
-| Day 3 | Three days after lesson | Pending |
-| Day 7 | One week after lesson | Pending |
-| Day 15 | Fifteen days after lesson | Pending |
-| Day 30 | Thirty days after lesson | Pending |
+Lesson date: **2026-12-27**
 
-Record actual calendar dates when the study session is completed. Do not mark a revision complete just because the date has passed.
+| Target | Planned date | Status | Revision task |
+|---|---|---|---|
+| Day 0 | 2026-12-27 | Completed | Explain ranking functions and tie-breakers; answer active-recall questions |
+| Day 1 | 2026-12-28 | Pending | Rebuild ROW_NUMBER CTE from memory; explain GROUP BY vs window functions |
+| Day 3 | 2026-12-30 | Pending | Solve a latest-record and deduplication variation without notes |
+| Day 7 | 2027-01-03 | Pending | Complete a short SQL ranking challenge with ties |
+| Day 15 | 2027-01-11 | Pending | Explain a production deduplication scenario and common failure modes |
+| Day 30 | 2027-01-26 | Pending | Rebuild the pattern and answer ranking/window-function interview questions |
+
+Do not mark a revision complete just because the date has passed. Mark it complete only after attempting the recall or exercise.
