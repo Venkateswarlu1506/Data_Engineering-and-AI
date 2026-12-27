@@ -123,3 +123,67 @@ Expected direction: explain SQL logical query processing and show how a CTE or s
 - [ ] Assignment attempted independently
 - [ ] Interview questions answered
 - [ ] Day 1 revision completed
+
+## 13. Day 1 learning wrap-up (2026-12-27)
+
+### What was practised
+
+- Difference between aggregation with GROUP BY and row-preserving window calculations.
+- OVER(), PARTITION BY, and ORDER BY.
+- Behaviour of ROW_NUMBER(), RANK(), and DENSE_RANK().
+- Filtering window results using a CTE because a window result is not available to the same query block's WHERE clause.
+- Latest-record selection and deterministic tie-breaking.
+- Deduplication: use ROW_NUMBER() with the business key in PARTITION BY and a meaningful deterministic sort order when exactly one row must be retained.
+
+### Important patterns
+
+Keep exactly one latest record per customer:
+
+    WITH ranked_records AS (
+        SELECT *,
+            ROW_NUMBER() OVER (
+                PARTITION BY customer_id
+                ORDER BY updated_at DESC, record_id DESC
+            ) AS rn
+        FROM customers
+    )
+    SELECT * FROM ranked_records WHERE rn = 1;
+
+Keep every record tied for the latest timestamp:
+
+    WITH ranked_records AS (
+        SELECT *,
+            DENSE_RANK() OVER (
+                PARTITION BY customer_id
+                ORDER BY updated_at DESC
+            ) AS date_rank
+        FROM customers
+    )
+    SELECT * FROM ranked_records WHERE date_rank = 1;
+
+Do not add a unique tie-breaker to the second pattern if the requirement is to preserve all rows tied on timestamp: doing so changes the ranking comparison and breaks the tie.
+
+### Learner observations and next focus
+
+- Strength: understands the purpose of partitioning and descending sort order after guided practice.
+- Strength: correctly distinguished ROW_NUMBER, RANK, and DENSE_RANK for tied values.
+- Needs reinforcement: reconstructing the complete syntax independently; one attempt omitted ROW_NUMBER() before OVER().
+- Needs reinforcement: selecting the correct business ordering column; an order ID is not automatically a timestamp.
+- Next practice: write the full latest-record CTE from a blank page, then practise deduplication using an order business key.
+
+### Interview quick recall
+
+1. Exactly one winner per business key: ROW_NUMBER() plus deterministic tie-breakers.
+2. Preserve all rows tied for first place: RANK() or DENSE_RANK(); for filtering rank 1, both retain the same tied rows.
+3. No gaps after ties: DENSE_RANK().
+4. Gaps after ties: RANK().
+5. Window functions preserve row-level detail; GROUP BY aggregates rows into groups.
+
+### Completion checklist
+
+- [x] Core concepts explained and discussed
+- [x] Guided examples and ranking exercises attempted
+- [x] CTE-based latest-record pattern practised
+- [x] Interview comparison of ranking functions completed
+- [ ] Rebuild the complete latest-record query independently without hints
+- [ ] Execute examples against a SQL database and validate results
