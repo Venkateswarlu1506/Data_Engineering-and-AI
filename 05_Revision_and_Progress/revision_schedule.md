@@ -40,3 +40,17 @@ Lesson date: **2026-12-30**
 | Day 7 | 2027-01-06 | Pending | Complete a combined window-function coding challenge |
 | Day 15 | 2027-01-14 | Pending | Explain late-arriving data impact and production handling |
 | Day 30 | 2027-01-29 | Pending | Rebuild queries and answer window-function interview questions |
+
+
+## Day 3 — SQL Top N Per Group
+
+Lesson date: **2026-12-30**
+
+| Target | Planned date | Status | Revision task |
+|---|---|---|---|
+| Day 0 | 2026-12-30 | Lesson completed; coding pending | Explain ranking tie behavior and outline top N per group from memory |
+| Day 1 | 2026-12-31 | Pending | Rebuild ROW_NUMBER top-two-per-customer query without notes |
+| Day 3 | 2027-01-02 | Pending | Solve top N with ties using RANK or DENSE_RANK |
+| Day 7 | 2027-01-06 | Pending | Complete a top products per category coding challenge |
+| Day 15 | 2027-01-14 | Pending | Explain tie policy, NULL handling and performance trade-offs |
+| Day 30 | 2027-01-29 | Pending | Rebuild both exact-N and include-ties patterns and answer interview questions |
