@@ -73,3 +73,20 @@ A topic is complete when you can explain it simply, write a basic implementation
 - Weak areas: complete syntax reconstruction without copying; alias reuse in the same SELECT list; CTE naming consistency; dialect-specific decimal division; independent end-to-end query writing.
 
 **Next action:** Complete Day 2 assignments independently, then revise Day 1 ranking functions and Day 2 window calculations on the scheduled recall dates.
+
+
+## Day 3 — 2026-12-30
+
+**Topic:** SQL top N records per group.
+
+**Lesson covered**
+- Used PARTITION BY to create independent ranking groups.
+- Compared ROW_NUMBER(), RANK() and DENSE_RANK() tie behavior.
+- Built a CTE pattern to calculate rank and filter in an outer query.
+- Discussed deterministic tie-breakers, NULL handling, QUALIFY dialect support and ranking performance.
+
+**Status:** Guided lesson completed; independent coding exercises pending.
+
+**Coding confidence:** Not yet reassessed. Reassess after the learner completes Exercise A without copying.
+
+**Next action:** Submit Exercise A (exactly two orders per customer), then attempt Exercise B (top two distinct amount levels).
