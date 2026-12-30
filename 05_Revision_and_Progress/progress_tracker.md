@@ -53,3 +53,23 @@ A topic is complete when you can explain it simply, write a basic implementation
 - 3 — Can implement a basic example with occasional hints.
 - 4 — Can independently implement and debug common cases.
 - 5 — Can explain trade-offs and handle production scenarios.
+
+## Day 2 — 2026-12-30
+
+**Topic:** SQL window aggregates, window frames, LAG(), LEAD(), amount difference and percentage change.
+
+**Guided practice completed**
+- Built a running total using SUM() OVER (PARTITION BY ... ORDER BY ... ROWS BETWEEN ...).
+- Explained cumulative frames versus bounded rolling frames.
+- Correctly identified that 3 PRECEDING plus CURRENT ROW includes a maximum of four rows.
+- Correctly described LAG() as previous-row value and LEAD() as next-row value, with business ordering.
+- Built a CTE pattern to calculate current amount, previous amount and difference.
+- Learned percentage-change calculation and NULLIF() protection for a zero denominator.
+- Correctly calculated a 50% increase for 900 compared with 600.
+
+**Assessment**
+- Conceptual understanding: good in guided discussion.
+- Coding confidence: 3/5 (provisional; full independent reconstruction and database execution remain pending).
+- Weak areas: complete syntax reconstruction without copying; alias reuse in the same SELECT list; CTE naming consistency; dialect-specific decimal division; independent end-to-end query writing.
+
+**Next action:** Complete Day 2 assignments independently, then revise Day 1 ranking functions and Day 2 window calculations on the scheduled recall dates.
