@@ -24,6 +24,8 @@ A comprehensive six-month, hands-on learning journey covering Senior Data Engine
 
 ## Six-month roadmap
 
+The complete **180-session day-wise plan** is maintained in the [Detailed Data Engineering and AI Roadmap](00_Roadmap/180_Day_Data_Engineering_AI_Roadmap.md). It includes the topic for every learning day, project phases, learning workflow, and readiness criteria.
+
 1. **Month 1 — Fundamentals:** SQL, Python, PySpark, databases, and data engineering foundations.
 2. **Month 2 — Azure ingestion:** Azure Data Factory, ADLS Gen2, and ingestion patterns.
 3. **Month 3 — Databricks:** Spark, PySpark, Delta Lake, and medallion architecture.
@@ -31,7 +33,7 @@ A comprehensive six-month, hands-on learning journey covering Senior Data Engine
 5. **Month 5 — Production engineering:** Git, CI/CD, security, governance, monitoring, and streaming.
 6. **Month 6 — AI and readiness:** AI agents, end-to-end deployment, system design, and interviews.
 
-The roadmap will be adjusted based on practical performance and revision results.
+The roadmap will be adjusted based on practical performance and revision results. A topic is mastered only after independent coding, troubleshooting, and review.
 
 ## Master project: Enterprise retail data platform
 
