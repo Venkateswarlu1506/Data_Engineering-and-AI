@@ -27,3 +27,16 @@ Lesson date: **2026-12-27**
 | Day 30 | 2027-01-26 | Pending | Rebuild the pattern and answer ranking/window-function interview questions |
 
 Do not mark a revision complete just because the date has passed. Mark it complete only after attempting the recall or exercise.
+
+## Day 2 — SQL Window Aggregates, Frames, LAG and LEAD
+
+Lesson date: **2026-12-30**
+
+| Target | Planned date | Status | Revision task |
+|---|---|---|---|
+| Day 0 | 2026-12-30 | Completed | Explain running totals, frames, LAG/LEAD and percentage change; complete guided calculations |
+| Day 1 | 2026-12-31 | Pending | Rebuild running-total and LAG query from memory |
+| Day 3 | 2027-01-02 | Pending | Solve rolling-frame and percentage-change exercises without notes |
+| Day 7 | 2027-01-06 | Pending | Complete a combined window-function coding challenge |
+| Day 15 | 2027-01-14 | Pending | Explain late-arriving data impact and production handling |
+| Day 30 | 2027-01-29 | Pending | Rebuild queries and answer window-function interview questions |
